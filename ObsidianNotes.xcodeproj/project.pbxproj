@@ -1,0 +1,493 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01D5D3544B4C4F2370E439E8 /* NoteIndexer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4248959F8959C986AEFE6098 /* NoteIndexer.swift */; };
+		104D39D996CD6AC66FE3F647 /* DailyNoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D76726F0A5165CA0E6D1844 /* DailyNoteView.swift */; };
+		2FD3D324D302708527490D26 /* PinnedNoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4CC40A52CDEA3919874A7A8 /* PinnedNoteView.swift */; };
+		391FD009D0B4D22C3E10E32D /* Note.swift in Sources */ = {isa = PBXBuildFile; fileRef = F24B4AF1EF767BED1738B042 /* Note.swift */; };
+		44C172844B3A65DD270BC794 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DE39501BC7473FE68296A264 /* ContentView.swift */; };
+		4A8BFC17673070A276848A97 /* ObsidianNotesWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = FC2F8C011066DFA352165166 /* ObsidianNotesWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		5151CE299AA2CF7332EC0837 /* AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DFA04E4420B045CF928744D /* AppGroup.swift */; };
+		79A179CFF04721515D0E83CE /* Note.swift in Sources */ = {isa = PBXBuildFile; fileRef = F24B4AF1EF767BED1738B042 /* Note.swift */; };
+		7D0DFED934E410308CC04B42 /* NoteIndexer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4248959F8959C986AEFE6098 /* NoteIndexer.swift */; };
+		825E26FD96849CF44B19A314 /* Provider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3475667F0D1379954FFF27C3 /* Provider.swift */; };
+		886EFA9E598769EF8EAA2F8F /* AppGroup.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DFA04E4420B045CF928744D /* AppGroup.swift */; };
+		9AFFBD1DEA1775F55B11FD60 /* ObsidianNotesWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 564DAE535663F601F18BCF51 /* ObsidianNotesWidget.swift */; };
+		A3632010E1C6225F0646FEDF /* VaultManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE8D7816FFD0A31D8957A284 /* VaultManager.swift */; };
+		EFD9367A446FEABD6673FAF7 /* RecentNotesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51472AFEB39321C336E1D5EB /* RecentNotesView.swift */; };
+		F9F466E0E335DC38DEFDE897 /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 480F926E9DF193E9BBC991BB /* App.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		EE11963DD11B7AF2FEB22D65 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D8AA5D26618DB1AF0FAC3794 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9ECC05416470B99AD15886CB;
+			remoteInfo = ObsidianNotesWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		256BBD3C2FF3C912AFD8B7DB /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				4A8BFC17673070A276848A97 /* ObsidianNotesWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1DFA04E4420B045CF928744D /* AppGroup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppGroup.swift; sourceTree = "<group>"; };
+		3475667F0D1379954FFF27C3 /* Provider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Provider.swift; sourceTree = "<group>"; };
+		4248959F8959C986AEFE6098 /* NoteIndexer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NoteIndexer.swift; sourceTree = "<group>"; };
+		44009CD518EAC56091BD84A7 /* ObsidianNotesWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ObsidianNotesWidget.entitlements; sourceTree = "<group>"; };
+		480F926E9DF193E9BBC991BB /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = App.swift; sourceTree = "<group>"; };
+		51472AFEB39321C336E1D5EB /* RecentNotesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentNotesView.swift; sourceTree = "<group>"; };
+		564DAE535663F601F18BCF51 /* ObsidianNotesWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ObsidianNotesWidget.swift; sourceTree = "<group>"; };
+		5D76726F0A5165CA0E6D1844 /* DailyNoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyNoteView.swift; sourceTree = "<group>"; };
+		664D34A7EA786FCD1B4869BA /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		85D5FF4FF2D8C283E0A241CB /* ObsidianNotes.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ObsidianNotes.entitlements; sourceTree = "<group>"; };
+		91986144C9F4C72DBF3D84CC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		B4CC40A52CDEA3919874A7A8 /* PinnedNoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PinnedNoteView.swift; sourceTree = "<group>"; };
+		DE39501BC7473FE68296A264 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E493D1C58E17AD28371B037E /* ObsidianNotes.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ObsidianNotes.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F24B4AF1EF767BED1738B042 /* Note.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Note.swift; sourceTree = "<group>"; };
+		FC2F8C011066DFA352165166 /* ObsidianNotesWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ObsidianNotesWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE8D7816FFD0A31D8957A284 /* VaultManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VaultManager.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		5E6298F3BDC1D1A4DC7B9053 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				1DFA04E4420B045CF928744D /* AppGroup.swift */,
+				4248959F8959C986AEFE6098 /* NoteIndexer.swift */,
+				8A40E4610BE043C6B5857E56 /* Models */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		89EEF94E4B184213A0EF438A /* ObsidianNotesWidget */ = {
+			isa = PBXGroup;
+			children = (
+				664D34A7EA786FCD1B4869BA /* Info.plist */,
+				44009CD518EAC56091BD84A7 /* ObsidianNotesWidget.entitlements */,
+				564DAE535663F601F18BCF51 /* ObsidianNotesWidget.swift */,
+				3475667F0D1379954FFF27C3 /* Provider.swift */,
+				B0FD6375C4B08178BB4B3263 /* Views */,
+			);
+			path = ObsidianNotesWidget;
+			sourceTree = "<group>";
+		};
+		8A40E4610BE043C6B5857E56 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F24B4AF1EF767BED1738B042 /* Note.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B0FD6375C4B08178BB4B3263 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				5D76726F0A5165CA0E6D1844 /* DailyNoteView.swift */,
+				B4CC40A52CDEA3919874A7A8 /* PinnedNoteView.swift */,
+				51472AFEB39321C336E1D5EB /* RecentNotesView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		BBCD0438984950DBB3F1D505 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E493D1C58E17AD28371B037E /* ObsidianNotes.app */,
+				FC2F8C011066DFA352165166 /* ObsidianNotesWidgetExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C507DA5DED850E747752C144 /* ObsidianNotes */ = {
+			isa = PBXGroup;
+			children = (
+				480F926E9DF193E9BBC991BB /* App.swift */,
+				DE39501BC7473FE68296A264 /* ContentView.swift */,
+				91986144C9F4C72DBF3D84CC /* Info.plist */,
+				85D5FF4FF2D8C283E0A241CB /* ObsidianNotes.entitlements */,
+				FE8D7816FFD0A31D8957A284 /* VaultManager.swift */,
+			);
+			path = ObsidianNotes;
+			sourceTree = "<group>";
+		};
+		CDF87A157EC05D6DAEB28200 = {
+			isa = PBXGroup;
+			children = (
+				C507DA5DED850E747752C144 /* ObsidianNotes */,
+				89EEF94E4B184213A0EF438A /* ObsidianNotesWidget */,
+				5E6298F3BDC1D1A4DC7B9053 /* Shared */,
+				BBCD0438984950DBB3F1D505 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1AE2810DB29C6653CF6096D4 /* ObsidianNotes */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 94F6AAC36B917C667E90F127 /* Build configuration list for PBXNativeTarget "ObsidianNotes" */;
+			buildPhases = (
+				952829C6C9F64FF16FFF5EA1 /* Sources */,
+				256BBD3C2FF3C912AFD8B7DB /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EEE81EE4B841D5FFF31ACA69 /* PBXTargetDependency */,
+			);
+			name = ObsidianNotes;
+			packageProductDependencies = (
+			);
+			productName = ObsidianNotes;
+			productReference = E493D1C58E17AD28371B037E /* ObsidianNotes.app */;
+			productType = "com.apple.product-type.application";
+		};
+		9ECC05416470B99AD15886CB /* ObsidianNotesWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E5A80D3A80041F767A56D366 /* Build configuration list for PBXNativeTarget "ObsidianNotesWidgetExtension" */;
+			buildPhases = (
+				74EF1D81F8159D3191DC021A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ObsidianNotesWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = ObsidianNotesWidgetExtension;
+			productReference = FC2F8C011066DFA352165166 /* ObsidianNotesWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D8AA5D26618DB1AF0FAC3794 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					1AE2810DB29C6653CF6096D4 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					9ECC05416470B99AD15886CB = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 69DA2F5BAF0CD4024D8C9AF3 /* Build configuration list for PBXProject "ObsidianNotes" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CDF87A157EC05D6DAEB28200;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = BBCD0438984950DBB3F1D505 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1AE2810DB29C6653CF6096D4 /* ObsidianNotes */,
+				9ECC05416470B99AD15886CB /* ObsidianNotesWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		74EF1D81F8159D3191DC021A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				886EFA9E598769EF8EAA2F8F /* AppGroup.swift in Sources */,
+				104D39D996CD6AC66FE3F647 /* DailyNoteView.swift in Sources */,
+				391FD009D0B4D22C3E10E32D /* Note.swift in Sources */,
+				01D5D3544B4C4F2370E439E8 /* NoteIndexer.swift in Sources */,
+				9AFFBD1DEA1775F55B11FD60 /* ObsidianNotesWidget.swift in Sources */,
+				2FD3D324D302708527490D26 /* PinnedNoteView.swift in Sources */,
+				825E26FD96849CF44B19A314 /* Provider.swift in Sources */,
+				EFD9367A446FEABD6673FAF7 /* RecentNotesView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		952829C6C9F64FF16FFF5EA1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F9F466E0E335DC38DEFDE897 /* App.swift in Sources */,
+				5151CE299AA2CF7332EC0837 /* AppGroup.swift in Sources */,
+				44C172844B3A65DD270BC794 /* ContentView.swift in Sources */,
+				79A179CFF04721515D0E83CE /* Note.swift in Sources */,
+				7D0DFED934E410308CC04B42 /* NoteIndexer.swift in Sources */,
+				A3632010E1C6225F0646FEDF /* VaultManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EEE81EE4B841D5FFF31ACA69 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 9ECC05416470B99AD15886CB /* ObsidianNotesWidgetExtension */;
+			targetProxy = EE11963DD11B7AF2FEB22D65 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		423F67042476337E636AE325 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		6B6474E367594A7915255957 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ObsidianNotes/ObsidianNotes.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = ObsidianNotes/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ledoweb.ObsidianNotes;
+				PRODUCT_NAME = ObsidianNotes;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		772458F02A034B58EB43CD43 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ObsidianNotesWidget/ObsidianNotesWidget.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = ObsidianNotesWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ledoweb.ObsidianNotes.widget;
+				PRODUCT_NAME = ObsidianNotesWidget;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		A247BAD4C6E59771E5B4ECA6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = ObsidianNotesWidget/ObsidianNotesWidget.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = ObsidianNotesWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ledoweb.ObsidianNotes.widget;
+				PRODUCT_NAME = ObsidianNotesWidget;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		C1D2C7AD3E43982CFF6AFAF5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		D2F7D5E3093ACE153C3863EF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = ObsidianNotes/ObsidianNotes.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = ObsidianNotes/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ledoweb.ObsidianNotes;
+				PRODUCT_NAME = ObsidianNotes;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		69DA2F5BAF0CD4024D8C9AF3 /* Build configuration list for PBXProject "ObsidianNotes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C1D2C7AD3E43982CFF6AFAF5 /* Debug */,
+				423F67042476337E636AE325 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		94F6AAC36B917C667E90F127 /* Build configuration list for PBXNativeTarget "ObsidianNotes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D2F7D5E3093ACE153C3863EF /* Debug */,
+				6B6474E367594A7915255957 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E5A80D3A80041F767A56D366 /* Build configuration list for PBXNativeTarget "ObsidianNotesWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A247BAD4C6E59771E5B4ECA6 /* Debug */,
+				772458F02A034B58EB43CD43 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D8AA5D26618DB1AF0FAC3794 /* Project object */;
+}
